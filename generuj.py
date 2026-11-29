@@ -201,9 +201,14 @@ SKETCH = {"eink": (900, 1200), "phone": (540, 1170), "tablet": (1280, 800), "cou
           "step1": (540, 1170), "step2": (540, 1170), "step3": (540, 1170), "menu": (540, 1170)}
 
 
+# Zrzuty w języku strony tylko po polsku i angielsku (2026-11-29, decyzja: „zrzuty tylko w języku polskim i angielski jako
+# fallback do pozostałych języków”) - czeska, niemiecka, norweska, duńska i szwedzka strona pokazują angielskie.
+SHOT_LANGS = ("pl", "en")
+
+
 def shot(lang, name):
-    """Ścieżka zrzutu względem korzenia strony: PNG danego języka, jeśli jest, inaczej szkic."""
-    png = f"assets/shots/{lang}/{name}.png"
+    """Ścieżka zrzutu względem korzenia strony: PNG po polsku albo po angielsku (pozostałe języki), inaczej szkic."""
+    png = f"assets/shots/{lang if lang in SHOT_LANGS else 'en'}/{name}.png"
     return png if (ROOT / png).exists() else f"assets/shots/_szkic/{name}.svg"
 
 

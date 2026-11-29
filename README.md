@@ -5,7 +5,7 @@ Statyczna: bez skryptów, analityki i zewnętrznych zasobów. Kod aplikacji jest
 
 Strony główne (`index.html` i `pl|cs|de|nb|da|sv/index.html`) składa `python3 generuj.py`: teksty w siedmiu
 językach są w `teksty.py`, układ i ręcznie rysowane ikony SVG w `generuj.py`, wygląd w `assets/site.css`
-(jasny i ciemny motyw, od 360 do 1440 px). Zrzuty aplikacji leżą w `assets/shots/<język>/` (eink, phone, tablet,
+(jasny i ciemny motyw, od 360 do 1440 px). Zrzuty aplikacji leżą w `assets/shots/pl/` i `assets/shots/en/` - pozostałe języki biorą angielskie (od 2026-11-29; eink, phone, tablet,
 step1–3 .png); brakujące zastępują szkice z `assets/shots/_szkic/`, więc po dodaniu zrzutów wystarczy
 ponownie uruchomić generator. Polityka prywatności (`privacy/`, `xx/privacy/`) i regulamin (`terms/`, `xx/terms/`) są pisane ręcznie
 (`assets/doc.css`) - generator podmienia w nich tylko przełącznik języków i odnośniki hreflang.
