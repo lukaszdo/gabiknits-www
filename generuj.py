@@ -124,12 +124,25 @@ ICONS = {
            '<ellipse cx="18.4" cy="10.6" rx="1.9" ry="2.4"/><path d="M7.5 17c0-3 2-5.2 4.6-5.2s4.6 2.2 4.6 5.2c0 2.2-2 2.9-3.2 3.5-.9.5-2 .5-2.9 0-1.2-.6-3.1-1.3-3.1-3.5z"/>',
     "cycle": '<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 3.5v4h-4"/><path d="M9 12h6M12 9v6"/>',
     "widget": '<rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M3.5 9h17M15 6.5l1.5 1 1.5-1"/><path d="M7 13h6M7 16.5h4"/>',
+    # pasek rządka (2026-12-02): kropla koloru / gotowe zestawy / lupa / projekt z własnym paskiem
+    "drop": '<path d="M12 3.5c3.4 4 5.6 7 5.6 10a5.6 5.6 0 0 1-11.2 0c0-3 2.2-6 5.6-10z"/><path d="M9.2 14a2.9 2.9 0 0 0 2.8 2.8"/>',
+    "presets": '<rect x="3" y="4.5" width="8" height="5.5" rx="1.6"/><rect x="13" y="4.5" width="8" height="5.5" rx="1.6" stroke-width="2.6"/>'
+               '<rect x="3" y="14" width="8" height="5.5" rx="1.6"/><rect x="13" y="14" width="8" height="5.5" rx="1.6"/>',
+    "lens": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L20.5 20.5M7.3 10.5h6.4"/>',
+    "folder": '<path d="M3.5 6.6c0-.8.7-1.5 1.5-1.5h4.2l2 2.2H19c.8 0 1.5.7 1.5 1.5v9.1c0 .8-.7 1.5-1.5 1.5H5c-.8 0-1.5-.7-1.5-1.5z"/>'
+              '<rect x="7" y="11.6" width="10" height="3.4" rx=".8"/>',
+    "chev": '<path d="M7 10l5 5 5-5"/>',
+    # stopka (2026-12-02): Facebook i Instagram ikonami zamiast nazw - kreską jak reszta ikon strony
+    "facebook": '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M15.2 7.6h-1.6c-1.3 0-2.1.8-2.1 2.2v10.7M9.4 12.6h5.3"/>',
+    "instagram": '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="16.9" cy="7.1" r=".9" fill="currentColor" stroke="none"/>',
     "globe": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/>',
 }
 # Od 2026-10-29 cztery filary - liczniki na trzecim miejscu (prośba użytkownika: jedna z głównych funkcji).
 PILLAR_ICONS = ["find", "row", "tally", "tablet"]
-# Punkty sekcji Liczniki, w kolejności ctr_points z T.
+# Punkty karty Liczniki w „Co potrafi” (od 2026-12-02, wcześniej osobna sekcja), w kolejności ctr_points z T.
 CTR_ICONS = ["paw", "tally", "cycle", "widget"]
+# Nowość 1.72 - pasek rządka, w kolejności rb_points z T: kolor, obramowanie i zestawy, powiększenie, projekt.
+RB_ICONS = ["drop", "presets", "lens", "folder"]
 EINK_ICONS = ["frame", "still", "buttons", "tabletcheck"]
 # Funkcje: jedna ikona na kartę, w kolejności feats z T (sekwencja, legenda, kilka schematów, rząd na środku,
 # licznik czasu, prowadzony pierwszy projekt z kotem Gabi, postęp zapisuje się sam, języki).
@@ -199,6 +212,7 @@ def store_badges(lang, t, cls=""):
 
 # --- Zrzuty: prawdziwe PNG z assets/shots/<lang>/, a do czasu ich powstania szkice SVG z _szkic/
 SKETCH = {"eink": (900, 1200), "phone": (540, 1170), "tablet": (1280, 800), "counters": (540, 1170), "counters-zoom": (760, 716),
+          "rowbar": (640, 1266), "rowbar-zoom": (760, 904),
           "step1": (540, 1170), "step2": (540, 1170), "step3": (540, 1170), "menu": (540, 1170)}
 
 
@@ -257,10 +271,11 @@ def page(lang):
     href = lambda l: f"{up}{home(l)}"
     # Kolejność w menu jak sekcje na stronie: od 2026-10-24 e-ink po funkcjach (wcześniej pierwszy) -
     # stronę otwierają telefon i tablet, e-ink to atut dla tych, którzy go mają.
-    # Liczniki (2026-10-29) zaraz po „Jak to działa” - jedna z głównych funkcji.
-    ids = ["how", "counters", "features", "eink", "faq", "contact"]
+    # Liczniki (2026-10-29) zaraz po „Jak to działa” - jedna z głównych funkcji; od 2026-12-02 w tym miejscu
+    # nowość (pasek rządka), a liczniki są rozwijaną kartą w „Co potrafi”.
+    ids = ["how", "rowbar", "features", "eink", "faq", "contact"]
     nav = list(t["nav"])
-    labels = nav[1:2] + [t["ctr_nav"]] + nav[2:3] + nav[0:1] + nav[3:]
+    labels = nav[1:2] + [t["rb_nav"]] + nav[2:3] + nav[0:1] + nav[3:]
     if SHOW_PRICE:
         ids.insert(3, "price")
         labels.insert(3, t["price_title"])
@@ -300,9 +315,30 @@ def page(lang):
         f'<li><span class="badge-ico">{icon(CTR_ICONS[k])}</span><div><h3>{e(a)}</h3><p>{e(b)}</p></div></li>'
         for k, (a, b) in enumerate(t["ctr_points"])
     )
+    rpoints = "".join(
+        f'<li><span class="badge-ico">{icon(RB_ICONS[k])}</span><div><h3>{e(a)}</h3><p>{e(b)}</p></div></li>'
+        for k, (a, b) in enumerate(t["rb_points"])
+    )
     feats = "".join(
         f'<li class="card"><span class="badge-ico">{icon(FEAT_ICONS[k])}</span><h3>{e(a)}</h3><p>{e(b)}</p></li>'
         for k, (a, b) in enumerate(t["feats"])
+    )
+    # Liczniki jako pierwsza, szeroka karta „Co potrafi” (2026-12-02, prośba: „Liczniki dać więcej i wtedy rozsunie
+    # się ta sekcja z opisem Liczników”): bez skryptów - <details>; „Więcej” rozsuwa kartę w dół i pokazuje dawną
+    # sekcję Liczniki (tytuł, wstęp, punkty, telefon z powiększonym widżetem). id="counters" dla starych odnośników.
+    ca, cb = t["ctr_card"]
+    ctr_card = (
+        f'<li class="card wide more" id="counters"><details>'
+        f'<summary><span class="badge-ico">{icon("tally")}</span>'
+        f'<span class="more-head"><h3>{e(ca)}</h3><p>{e(cb)}</p></span>'
+        f'<span class="more-btn"><span class="o">{e(t["more"])}</span><span class="c">{e(t["less"])}</span>{icon("chev")}</span></summary>'
+        f'<div class="more-body">'
+        f'<header class="more-intro"><h3>{e(t["ctr_title"])}</h3><p>{e(t["ctr_lead"])}</p></header>'
+        f'<div class="ctr-body">'
+        f'<div class="ctr-stage">{device("phone", img(t, lang, up, "counters"))}'
+        f'<figure class="ctr-zoom">{img(t, lang, up, "counters-zoom")}<figcaption>{e(t["ctr_zoomcap"])}</figcaption></figure></div>'
+        f'<ul class="cpoints">{cpoints}</ul>'
+        f'</div></div></details></li>'
     )
     # Sekcja „Czym się różni” (2026-11-05) zaraz po filarach - wygląd kart z „Co potrafi” (klasa features:
     # tło i kreski). Języki bez kluczy diff_* jej nie mają (na razie tylko polski).
@@ -409,14 +445,14 @@ def page(lang):
   <ol class="steps">{steps}</ol>
 </div></section>
 
-<section id="counters" class="sec counters"><div class="wrap">
-  <header class="sec-head center"><p class="eyebrow">{e(t["ctr_eyebrow"])}</p><h2>{e(t["ctr_title"])}</h2><p class="lead">{e(t["ctr_lead"])}</p></header>
+<section id="rowbar" class="sec news"><div class="wrap">
+  <header class="sec-head center"><p class="eyebrow">{e(t["rb_eyebrow"])}</p><h2>{e(t["rb_title"])}</h2><p class="lead">{e(t["rb_lead"])}</p></header>
   <div class="ctr-body">
-    <div class="ctr-stage">
-      {device("phone", img(t, lang, up, "counters"))}
-      <figure class="ctr-zoom">{img(t, lang, up, "counters-zoom")}<figcaption>{e(t["ctr_zoomcap"])}</figcaption></figure>
+    <div class="ctr-stage rb">
+      {device("phone", img(t, lang, up, "rowbar"))}
+      <figure class="ctr-zoom">{img(t, lang, up, "rowbar-zoom")}<figcaption>{e(t["rb_zoomcap"])}</figcaption></figure>
     </div>
-    <ul class="cpoints">{cpoints}</ul>
+    <ul class="cpoints">{rpoints}</ul>
   </div>
 </div></section>
 
@@ -424,7 +460,7 @@ def page(lang):
   <header class="sec-head center"><h2>{e(t["feat_title"])}</h2><p class="lead">{e(t["feat_lead"])}</p></header>
   <div class="feat-body">
     <div class="feat-shot">{device("phone", img(t, lang, up, "menu"))}</div>
-    <ul class="cards">{feats}</ul>
+    <ul class="cards">{ctr_card}{feats}</ul>
   </div>
 </div></section>
 
@@ -473,7 +509,7 @@ def page(lang):
   </div>
   <div class="foot-row small">
     <span>{e(COMPANY)} · <span class="nw">{e(t["vat"])}</span></span>
-    <span><a href="{privacy}">{e(t["privacy"])}</a> · <a href="{terms}">{e(t["terms"])}</a>{tip} · <a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="{FACEBOOK}" rel="me">Facebook</a> · <a href="{INSTAGRAM}" rel="me">Instagram</a></span>
+    <span><a href="{privacy}">{e(t["privacy"])}</a> · <a href="{terms}">{e(t["terms"])}</a>{tip} · <a href="mailto:{EMAIL}">{EMAIL}</a><span class="social"><a href="{FACEBOOK}" rel="me" aria-label="Facebook" title="Facebook">{icon("facebook")}</a><a href="{INSTAGRAM}" rel="me" aria-label="Instagram" title="Instagram">{icon("instagram")}</a></span></span>
   </div>
 </div></footer>
 </body>

@@ -166,8 +166,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .pillar h3{font-size:1.3rem;margin:4px 0 8px}
 .pillar p{color:var(--muted)}
 
-/* ---------- Liczniki (2026-10-29): tekst z punktami i telefon z powiększonym widżetem ---------- */
-.sec.counters{background:var(--teal-soft);border-top:1px solid var(--rule)}
+/* ---------- Nowość (do 2026-12-02 liczniki, od 1.72 pasek rządka): tekst z punktami i telefon z powiększonym wycinkiem ---------- */
+.sec.news{background:var(--teal-soft);border-top:1px solid var(--rule)}
 .ctr-body{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:center}
 .cpoints{list-style:none;margin:0;padding:0;display:grid;gap:30px}
 .cpoints li{display:flex;gap:16px;align-items:flex-start}
@@ -183,6 +183,47 @@ ul,ol{margin:0;padding:0;list-style:none}
 .ctr-zoom img{border-radius:12px;width:100%}
 .ctr-zoom figcaption{position:absolute;top:-14px;left:18px;background:var(--teal);color:#fff;font-size:.8rem;font-weight:700;
   letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+/* Pasek rządka (2026-12-02): wycinek karty Ustawień jest wyższy niż widżet Liczniki - węższy, żeby nie zasłonił
+   paska na telefonie (telefon z prawej pokazuje pasek, karta z lewej - skąd go ustawić). */
+.ctr-stage.rb .ctr-zoom{width:54%;transform:translateY(-50%)}
+.ctr-stage.rb .device.phone{width:47%}
+/* Od 2026-12-02 (prośba: „pokaż więcej tych ustawień”) cała karta w dwóch kolumnach - obrazek prawie kwadratowy,
+   więc szersza scena kosztem kolumny punktów i karta na 2/3 sceny; zasłania tylko lewy skraj telefonu. */
+.news .ctr-body{grid-template-columns:1fr;gap:64px}
+.ctr-stage.rb{max-width:920px}
+.ctr-stage.rb .ctr-zoom{width:62%}
+.ctr-stage.rb .device.phone{width:36%;margin-right:4%}
+.news .cpoints{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+
+/* ---------- Liczniki w „Co potrafi” (2026-12-02): pierwsza karta na całą szerokość, „Więcej” rozsuwa ją w dół ---------- */
+.feat-body .cards .wide{grid-column:1/-1}
+.card.more{padding:0;overflow:hidden}
+.more summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:28px 26px}
+.more summary::-webkit-details-marker{display:none}
+.more summary:focus-visible{outline:3px solid var(--yarn);outline-offset:-3px;border-radius:var(--radius)}
+.more summary .badge-ico{margin:0}
+.more summary{font-weight:400}
+.more-head h3{margin:0 0 6px}
+.more-head p{color:var(--muted);font-size:1.0625rem}
+.more-btn{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--teal);color:var(--teal);font-weight:700;font-size:1rem;
+  padding:9px 14px 9px 18px;border-radius:999px;white-space:nowrap}
+.more-btn .ico{width:20px;height:20px;transition:transform .2s}
+.more summary:hover .more-btn{background:var(--teal-soft)}
+.more-btn .c{display:none}
+.more details[open] .more-btn .o{display:none}
+.more details[open] .more-btn .c{display:inline}
+.more details[open] .more-btn .ico{transform:rotate(180deg)}
+.more-body{border-top:1px solid var(--rule);padding:34px 30px 40px;background:var(--teal-soft)}
+.more-intro{max-width:44em;margin-bottom:34px}
+.more-intro h3{font-size:1.5rem;margin:0 0 10px}
+.more-intro p{color:var(--muted)}
+.more .ctr-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.more .ctr-stage .device.phone{width:56%}
+.more .ctr-zoom{width:90%}
+.more .cpoints{gap:24px}
+/* Ikony punktów na białym kafelku, jak w dawnej sekcji - ogólne .card .badge-ico (miętowe) stoi niżej i wygrywało. */
+.more .cpoints .badge-ico{background:var(--card);box-shadow:var(--shadow-sm)}
+@media (prefers-reduced-motion: reduce){.more-btn .ico{transition:none}}
 
 /* ---------- E-ink: papierowa szarość, czerń i biel ---------- */
 .sec.eink{background:var(--eink-bg)}
@@ -311,6 +352,12 @@ ul,ol{margin:0;padding:0;list-style:none}
 .foot .brand{font-size:1.25rem}
 .foot .brand img{width:36px}
 .foot-row.small a{color:var(--muted)}
+/* Facebook i Instagram ikonami (2026-12-02) - cel dotyku 40 px, kolor tekstu stopki, ciemniejsze pod kursorem.
+   Ujemny margines w pionie: wysokie pole nie podnosi wiersza (inaczej „Postaw Gabie kawę”, wyrównane do dołu wiersza, zjeżdżało). */
+.social{display:inline-flex;gap:4px;margin:-10px 0 -10px 12px;vertical-align:middle}
+.social a{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;color:var(--muted)}
+.social a:hover{color:var(--ink);background:var(--paper-2)}
+.social .ico{width:24px;height:24px}
 
 /* ---------- Szerokości pośrednie ---------- */
 @media (max-width:1180px){
@@ -322,6 +369,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .pillar:nth-child(3){border-left:0}
   .pillar:nth-child(n+3){border-top:1px solid var(--rule)}
   .ctr-body{gap:48px}
+  .news .cpoints{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 34px}
 }
 @media (max-width:1000px){
   .feat-body{grid-template-columns:1fr;gap:36px}
@@ -337,6 +385,12 @@ ul,ol{margin:0;padding:0;list-style:none}
   .pillars{grid-template-columns:1fr}
   .ctr-body{grid-template-columns:1fr;gap:56px}
   .cpoints{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 34px}
+  .more .ctr-body{grid-template-columns:1fr;gap:44px}
+  /* Pasek rządka na węższych ekranach: telefon, pod nim karta ustawień na całą szerokość - nałożona byłaby nieczytelna. */
+  .ctr-stage.rb{max-width:600px}
+  .ctr-stage.rb .device.phone{width:min(300px,62%);margin:0 auto}
+  .ctr-stage.rb .ctr-zoom{position:relative;top:auto;transform:none;width:100%;margin-top:40px}
+  .more .ctr-stage{max-width:560px}
   .pillar + .pillar{border-left:0;border-top:1px solid var(--rule)}
   .steps{grid-template-columns:1fr;max-width:560px;margin:0 auto;gap:56px}
   .priv-card{grid-template-columns:1fr;padding:48px;gap:36px}
@@ -372,7 +426,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .badge-ico{width:48px;height:48px;border-radius:14px}
   .badge-ico .ico{width:24px;height:24px}
   .epoints{grid-template-columns:1fr;gap:24px}
-  .cpoints{grid-template-columns:1fr;gap:24px}
+  .cpoints,.news .cpoints{grid-template-columns:1fr;gap:24px}
   .ctr-stage .device.phone{width:52%}
   .ctr-zoom{width:86%;padding:6px;border-radius:16px}
   .ctr-zoom figcaption{font-size:.72rem;top:-12px}
@@ -383,6 +437,14 @@ ul,ol{margin:0;padding:0;list-style:none}
   .card .badge-ico{margin:0;width:48px;height:48px}
   .card h3{margin:0}
   .card p{grid-column:1/-1;margin-top:14px}
+  .card.more{display:block;padding:0}
+  .more summary{grid-template-columns:auto minmax(0,1fr);gap:16px;padding:24px 22px}
+  .more-head{display:contents}
+  .more-head h3{margin:0}
+  .more-head p{grid-column:1/-1;margin-top:0}
+  .more-btn{grid-column:1/-1;justify-self:start}
+  .more-body{padding:28px 18px 32px}
+  .more .cpoints{grid-template-columns:1fr}
   .pillar{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center}
   .pillar > div{display:contents}
   .pillar h3{margin:0}

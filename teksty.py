@@ -38,9 +38,24 @@ T = {
             ("Tap the chart", "Gabi Knits finds the chart’s frame and grid, counts the rows and asks you to check them. You can adjust the edges with the handles."),
             ("Knit row by row", "The current row is clearly marked and the counter shows “Row 14 of 40”. “Next row” moves on, “Previous row” goes back."),
         ],
-        # Liczniki (2026-10-29): łapka i liczniki z nazwami - sekcja zaraz po „Jak to działa”.
-        "ctr_nav": "Counters",
-        "ctr_eyebrow": "New: counters",
+        # Liczniki (2026-10-29): łapka i liczniki z nazwami - do 2026-12-02 sekcja „Nowość” zaraz po „Jak to działa”,
+        # od 1.72 rozwijana karta w „Co potrafi” (ctr_card, „Więcej” pokazuje ctr_title, ctr_lead, ctr_points i zrzuty).
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Row marker",
+        "rb_eyebrow": "New",
+        "rb_title": "A personalised row marker",
+        "rb_lead": "Every chart is different, and so are your eyes. Set the marker so the row you’re knitting stands out at once – colour, border, magnifier – and the preview shows each change live.",
+        "rb_points": [
+            ("Colour and transparency", "Nine fill colours, or no fill at all – just the border. Set the transparency from full colour to barely visible – the chart symbols always show through."),
+            ("Border and ready-made sets", "Border colour and thickness, with side borders or just a line above and below the row. Or pick a ready-made set with one tap: Gentle, Strong, Cool, Warm, Frame only."),
+            ("A bigger row, neighbours in view", "Magnify the current row: small, medium or large. The chart moves apart above and below it, so the rows next to it stay whole. Dim the rest of the chart lightly or strongly."),
+            ("Each project its own way", "Every project remembers its own marker, and “Set as default” gives it to new projects. Two taps on the marker open its settings. On e-ink you choose the frame’s thickness and style, its sides and the magnifier."),
+        ],
+        "rb_zoomcap": "Marker settings",
+        "ctr_card": ("Counters", "A simple counter with Gaba’s paw and up to eight counters with names – they keep track of cycles and remind you one row ahead what to do."),
+        "more": "More",
+        "less": "Less",
         "ctr_title": "Count everything, not just the chart",
         "ctr_lead": "A project is more than one chart. Counters sit right on the page, next to your pattern – use them to count rows of stockinette from the written pattern, repeats and decreases.",
         "ctr_points": [
@@ -75,6 +90,8 @@ T = {
             "counters": "Gabi Knits on a phone: the Counters widget over the Gabi chart – three counters with notebook tally marks, the reminder “Next row · Neckline: −2 stitches” and the paw counter at 17",
             "counters-zoom": "The Counters widget up close: Neckline at 23 with a decrease every 6 rows, Sleeve at 37, Back at 52 and the reminder for the next row",
             "menu": "Gabi Knits on a phone: the “…” menu open over the Gabi chart, with every tool in one place – projects, chart, draw, back to row 1, rotate, landscape, zoom, counters, history, help and settings",
+            "rowbar": "Gabi Knits on a phone: row 27 of the Gabi chart under a lilac marker with a violet border, magnified, with the chart moved apart above and below it",
+            "rowbar-zoom": "The Row marker card in Settings: a live preview of the lilac marker and six ready-made sets",
         },
         "price_title": "Price",
         "plans": [
@@ -167,8 +184,22 @@ T = {
             ("Dotknij schematu", "Gabi Knits sama znajduje ramkę i siatkę schematu i liczy rządki, a potem prosi o sprawdzenie. Krawędzie poprawisz uchwytami."),
             ("Dziergaj rządek po rządku", "Bieżący rządek jest wyraźnie zaznaczony, a licznik pokazuje „Rządek 14 z 40”. „Następny rządek” prowadzi dalej, „Poprzedni rządek” cofa."),
         ],
-        "ctr_nav": "Liczniki",
-        "ctr_eyebrow": "Nowość: liczniki",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Pasek rządka",
+        "rb_eyebrow": "Nowość",
+        "rb_title": "Spersonalizowany pasek rządka",
+        "rb_lead": "Każdy schemat jest inny i każdy wzrok też. Ustaw pasek tak, żeby dziergany rządek było widać od razu – kolor, obramowanie, powiększenie – a podgląd pokaże każdą zmianę na żywo.",
+        "rb_points": [
+            ("Kolor i przezroczystość", "Dziewięć kolorów wypełnienia albo bez wypełnienia – sama ramka. Przezroczystość ustawisz od pełnego koloru do „ledwie widać” – symbole schematu zawsze prześwitują."),
+            ("Obramowanie i gotowe zestawy", "Kolor i grubość obramowania, z ramkami bocznymi albo tylko z kreską nad i pod rządkiem. Albo jednym dotknięciem gotowy zestaw: Delikatny, Mocny, Chłodny, Ciepły, Sama ramka."),
+            ("Większy rządek, sąsiedzi na widoku", "Powiększenie rządka: małe, średnie albo duże. Schemat rozsuwa się nad i pod rządkiem, więc sąsiednie rządki zostają całe. Resztę schematu przygasisz lekko albo mocno."),
+            ("Każdy projekt po swojemu", "Każdy projekt pamięta własny pasek, a „Ustaw jako domyślny” przenosi go do nowych projektów. Dwa dotknięcia paska od razu otwierają jego ustawienia. Na e-inku wybierasz grubość i styl ramki, boki i powiększenie."),
+        ],
+        "rb_zoomcap": "Ustawienia paska",
+        "ctr_card": ("Liczniki", "Zwykły licznik z łapką Gaby i do ośmiu liczników z nazwami – pilnują cykli i przypominają rządek wcześniej, co trzeba zrobić."),
+        "more": "Więcej",
+        "less": "Zwiń",
         "ctr_title": "Policz wszystko, nie tylko schemat",
         "ctr_lead": "Robótka to nie tylko jeden schemat. Liczniki są na stronie, tuż obok wzoru – policzysz nimi rządki dżerseju z opisu, powtórzenia i ujęcia oczek.",
         "ctr_points": [
@@ -203,6 +234,8 @@ T = {
             "counters": "Gabi Knits na telefonie: widżet Liczniki nad schematem Gabi – trzy liczniki z kreskami jak w zeszycie, przypomnienie „Następny rządek · Dekolt: −2 oczka” i łapka z liczbą 17",
             "counters-zoom": "Widżet Liczniki z bliska: Dekolt na 23 z ujęciem co 6 rządków, Rękaw na 37, Tył na 52 i przypomnienie o następnym rządku",
             "menu": "Gabi Knits na telefonie: rozwinięte menu „…” nad schematem Gabi, ze wszystkimi funkcjami w jednym miejscu – Projekty, Schemat, Rysuj, Do rządka 1, Obróć, Ekran poziomo, Powiększ, Liczniki, Historia, Pomoc i Ustawienia",
+            "rowbar": "Gabi Knits na telefonie: rządek 27 schematu Gabi pod liliowym paskiem z fioletowym obramowaniem, powiększony, a schemat rozsunięty nad nim i pod nim",
+            "rowbar-zoom": "Karta „Pasek rządka” w Ustawieniach: podgląd liliowego paska na żywo i sześć gotowych zestawów",
         },
         "price_title": "Cena",
         "plans": [
@@ -293,8 +326,22 @@ T = {
             ("Klepni na schéma", "Gabi Knits sama najde rámeček a mřížku schématu, spočítá řady a pak tě požádá o kontrolu. Okraje upravíš úchyty."),
             ("Pleť řadu po řadě", "Aktuální řada je zřetelně označená a počítadlo ukazuje „Řada 14 z 40“. „Další řada“ tě posune dál, „Předchozí řada“ vrátí zpět."),
         ],
-        "ctr_nav": "Počítadla",
-        "ctr_eyebrow": "Novinka: počítadla",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Pruh řady",
+        "rb_eyebrow": "Novinka",
+        "rb_title": "Pruh řady podle tebe",
+        "rb_lead": "Každé schéma je jiné a každé oči taky. Nastav si pruh tak, aby pletená řada byla vidět hned – barva, ohraničení, zvětšení – a náhled ukáže každou změnu naživo.",
+        "rb_points": [
+            ("Barva a průhlednost", "Devět barev výplně, nebo žádná výplň – jen rámeček. Průhlednost nastavíš od plné barvy po „sotva vidět“ – symboly schématu vždy prosvítají."),
+            ("Ohraničení a hotové sady", "Barva a tloušťka ohraničení, s bočními okraji, nebo jen čára nad řadou a pod ní. Nebo jedním klepnutím hotová sada: Jemný, Výrazný, Chladný, Teplý, Jen rámeček."),
+            ("Větší řada, sousední na očích", "Zvětšení řady: malé, střední, nebo velké. Schéma se nad řadou a pod ní rozestoupí, takže sousední řady zůstanou celé. Zbytek schématu můžeš lehce nebo silně ztlumit."),
+            ("Každý projekt po svém", "Každý projekt si pamatuje vlastní pruh a „Nastavit jako výchozí“ ho předá novým projektům. Dvě klepnutí na pruh hned otevřou jeho nastavení. Na e-inku volíš tloušťku a styl rámečku, boky a zvětšení."),
+        ],
+        "rb_zoomcap": "Nastavení pruhu",
+        "ctr_card": ("Počítadla", "Jednoduché počítadlo s tlapkou Gaby a až osm počítadel s názvy – hlídají cykly a o řadu dřív připomenou, co je potřeba udělat."),
+        "more": "Více",
+        "less": "Méně",
         "ctr_title": "Počítej všechno, nejen schéma",
         "ctr_lead": "Pletení není jen jedno schéma. Počítadla jsou přímo na stránce vedle návodu – spočítáš jimi řady žerzeje z návodu, opakování i ujímání.",
         "ctr_points": [
@@ -329,6 +376,8 @@ T = {
             "counters": "Gabi Knits na telefonu: widget Počítadla nad schématem Gabi – tři počítadla s čárkami jako v sešitě, připomínka „Další řada · Výstřih: −2 oka“ a tlapka s číslem 17",
             "counters-zoom": "Widget Počítadla zblízka: Výstřih na 23 s ujímáním každých 6 řad, Rukáv na 37, Záda na 52 a připomínka další řady",
             "menu": "Gabi Knits na telefonu: rozbalená nabídka „…“ nad schématem Gabi, se všemi funkcemi na jednom místě – projekty, schéma, kreslení, zpět na řadu 1, otočení, na šířku, zvětšení, počítadla, historie, nápověda a nastavení",
+            "rowbar": "Gabi Knits na telefonu: řada 27 schématu Gabi pod šeříkovým pruhem s fialovým ohraničením, zvětšená, schéma nad ní a pod ní rozestoupené",
+            "rowbar-zoom": "Karta Pruh řady v Nastavení: náhled šeříkového pruhu naživo a šest hotových sad",
         },
         "price_title": "Cena",
         "plans": [
@@ -417,8 +466,22 @@ T = {
             ("Tippe auf das Diagramm", "Gabi Knits findet Rahmen und Raster des Diagramms, zählt die Reihen und lässt dich kurz prüfen. Die Ränder passt du mit den Griffen an."),
             ("Stricke Reihe für Reihe", "Die aktuelle Reihe ist deutlich markiert, der Zähler zeigt „Reihe 14 von 40“. „Nächste Reihe“ geht weiter, „Vorherige Reihe“ zurück."),
         ],
-        "ctr_nav": "Zähler",
-        "ctr_eyebrow": "Neu: Zähler",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Reihenbalken",
+        "rb_eyebrow": "Neu",
+        "rb_title": "Dein Reihenbalken, wie du ihn magst",
+        "rb_lead": "Jedes Diagramm ist anders, und jedes Auge auch. Stell den Balken so ein, dass die Reihe, die du strickst, sofort ins Auge fällt – Farbe, Rahmen, Vergrößerung –, und die Vorschau zeigt jede Änderung live.",
+        "rb_points": [
+            ("Farbe und Transparenz", "Neun Füllfarben oder gar keine Füllung – nur der Rahmen. Die Transparenz reicht von voller Farbe bis kaum sichtbar – die Symbole des Diagramms scheinen immer durch."),
+            ("Rahmen und fertige Sets", "Farbe und Stärke des Rahmens, mit Seitenrändern oder nur einer Linie über und unter der Reihe. Oder mit einem Tipp ein fertiges Set: Zart, Kräftig, Kühl, Warm, Nur Rahmen."),
+            ("Größere Reihe, Nachbarn im Blick", "Vergrößere die aktuelle Reihe: klein, mittel oder groß. Das Diagramm rückt darüber und darunter auseinander, sodass die Nachbarreihen ganz bleiben. Den Rest des Diagramms kannst du leicht oder stark abblenden."),
+            ("Jedes Projekt auf seine Art", "Jedes Projekt merkt sich seinen eigenen Balken, und „Als Standard festlegen“ gibt ihn an neue Projekte weiter. Zweimal auf den Balken tippen öffnet seine Einstellungen. Auf E-Ink wählst du Stärke und Stil des Rahmens, die Seiten und die Vergrößerung."),
+        ],
+        "rb_zoomcap": "Balken-Einstellungen",
+        "ctr_card": ("Zähler", "Ein einfacher Zähler mit Gabas Pfote und bis zu acht Zähler mit Namen – sie behalten Zyklen im Blick und erinnern dich eine Reihe vorher, was zu tun ist."),
+        "more": "Mehr",
+        "less": "Weniger",
         "ctr_title": "Zähl alles, nicht nur das Diagramm",
         "ctr_lead": "Ein Projekt ist mehr als ein Diagramm. Die Zähler stehen direkt neben deiner Anleitung – für Reihen glatt rechts aus der Anleitung, Wiederholungen und Abnahmen.",
         "ctr_points": [
@@ -453,6 +516,8 @@ T = {
             "counters": "Gabi Knits auf dem Handy: das Widget Zähler über dem Diagramm Gabi – drei Zähler mit Strichen wie im Heft, die Erinnerung „Nächste Reihe · Ausschnitt: −2 Maschen“ und das Pfötchen bei 17",
             "counters-zoom": "Das Widget Zähler aus der Nähe: Ausschnitt bei 23 mit einer Abnahme alle 6 Reihen, Ärmel bei 37, Rücken bei 52 und die Erinnerung für die nächste Reihe",
             "menu": "Gabi Knits auf dem Handy: das geöffnete Menü „…“ über dem Diagramm Gabi, mit allen Funktionen an einem Ort – Projekte, Diagramm, Zeichnen, zurück zu Reihe 1, Drehen, Querformat, Zoom, Zähler, Verlauf, Hilfe und Einstellungen",
+            "rowbar": "Gabi Knits auf dem Handy: Reihe 27 des Diagramms Gabi unter einem fliederfarbenen Balken mit violettem Rahmen, vergrößert, das Diagramm darüber und darunter auseinandergerückt",
+            "rowbar-zoom": "Die Karte Reihenbalken in den Einstellungen: Live-Vorschau des fliederfarbenen Balkens und sechs fertige Sets",
         },
         "price_title": "Preis",
         "plans": [
@@ -541,8 +606,22 @@ T = {
             ("Trykk på diagrammet", "Gabi Knits finner rammen og rutenettet i diagrammet og teller radene, og ber deg så sjekke. Kantene justerer du med håndtakene."),
             ("Strikk rad for rad", "Gjeldende rad er tydelig markert, og telleren viser «Rad 14 av 40». «Neste rad» går videre, «Forrige rad» går tilbake."),
         ],
-        "ctr_nav": "Tellere",
-        "ctr_eyebrow": "Nytt: tellere",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Radlinje",
+        "rb_eyebrow": "Nytt",
+        "rb_title": "Radlinjen slik du vil ha den",
+        "rb_lead": "Hvert diagram er forskjellig, og det er øynene også. Still inn linjen slik at raden du strikker, synes med en gang – farge, kant, forstørrelse – og forhåndsvisningen viser hver endring direkte.",
+        "rb_points": [
+            ("Farge og gjennomsiktighet", "Ni fyllfarger, eller ingen fyll – bare kanten. Gjennomsiktigheten går fra full farge til knapt synlig – symbolene i diagrammet synes alltid gjennom."),
+            ("Kant og ferdige sett", "Kantens farge og tykkelse, med sidekanter eller bare en strek over og under raden. Eller et ferdig sett med ett trykk: Diskret, Kraftig, Kjølig, Varm, Bare kant."),
+            ("Større rad, naboene synlige", "Forstørr raden du er på: liten, middels eller stor. Diagrammet glir fra hverandre over og under den, så naboradene blir hele. Resten av diagrammet kan du dempe lett eller sterkt."),
+            ("Hvert prosjekt på sin måte", "Hvert prosjekt husker sin egen radlinje, og «Angi som standard» gir den til nye prosjekter. To trykk på linjen åpner innstillingene. På e-ink velger du rammens tykkelse og stil, sidene og forstørrelsen."),
+        ],
+        "rb_zoomcap": "Innstillinger for linjen",
+        "ctr_card": ("Tellere", "En enkel teller med Gabas pote og opptil åtte tellere med navn – de holder styr på sykluser og minner deg på én rad i forveien hva du skal gjøre."),
+        "more": "Mer",
+        "less": "Mindre",
         "ctr_title": "Tell alt, ikke bare diagrammet",
         "ctr_lead": "Et prosjekt er mer enn ett diagram. Tellerne står rett på siden, ved siden av oppskriften – med dem teller du rader glattstrikk fra oppskriften, gjentakelser og fellinger.",
         "ctr_points": [
@@ -577,6 +656,8 @@ T = {
             "counters": "Gabi Knits på mobil: widgeten Tellere over diagrammet Gabi – tre tellere med streker som i en notatbok, påminnelsen «Neste rad · Halsåpning: −2 masker» og poten på 17",
             "counters-zoom": "Widgeten Tellere på nært hold: Halsåpning på 23 med felling hver 6. rad, Erme på 37, Bakstykke på 52 og påminnelsen for neste rad",
             "menu": "Gabi Knits på mobil: menyen «…» åpen over diagrammet Gabi, med alle funksjonene samlet – prosjekter, diagram, tegning, tilbake til rad 1, rotering, liggende, zoom, tellere, historikk, hjelp og innstillinger",
+            "rowbar": "Gabi Knits på mobil: rad 27 i diagrammet Gabi under en lilla radlinje med fiolett kant, forstørret, med diagrammet skjøvet fra hverandre over og under",
+            "rowbar-zoom": "Kortet Radlinje i Innstillinger: forhåndsvisning av den lilla linjen og seks ferdige sett",
         },
         "price_title": "Pris",
         "plans": [
@@ -665,8 +746,22 @@ T = {
             ("Tryk på diagrammet", "Gabi Knits finder selv diagrammets ramme og gitter, tæller rækkerne og beder dig tjekke dem. Kanterne retter du med håndtagene."),
             ("Strik række for række", "Den aktuelle række er tydeligt markeret, og tælleren viser »Række 14 af 40«. »Næste række« går videre, »Forrige række« går tilbage."),
         ],
-        "ctr_nav": "Tællere",
-        "ctr_eyebrow": "Nyt: tællere",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Rækkebjælke",
+        "rb_eyebrow": "Nyt",
+        "rb_title": "Rækkebjælken, som du vil have den",
+        "rb_lead": "Hvert diagram er forskelligt, og det er øjnene også. Indstil bjælken, så rækken du strikker, ses med det samme – farve, kant, forstørrelse – og forhåndsvisningen viser hver ændring direkte.",
+        "rb_points": [
+            ("Farve og gennemsigtighed", "Ni fyldfarver eller slet ingen fyld – kun kanten. Gennemsigtigheden går fra fuld farve til knap synlig – diagrammets symboler skinner altid igennem."),
+            ("Kant og færdige sæt", "Kantens farve og tykkelse, med sidekanter eller kun en streg over og under rækken. Eller et færdigt sæt med ét tryk: Diskret, Kraftig, Kølig, Varm, Kun kant."),
+            ("Større række, naboerne i syne", "Forstør den aktuelle række: lille, mellem eller stor. Diagrammet glider fra hinanden over og under den, så naborækkerne forbliver hele. Resten af diagrammet kan du dæmpe let eller stærkt."),
+            ("Hvert projekt på sin måde", "Hvert projekt husker sin egen bjælke, og »Angiv som standard« giver den til nye projekter. To tryk på bjælken åbner dens indstillinger. På e-ink vælger du rammens tykkelse og stil, siderne og forstørrelsen."),
+        ],
+        "rb_zoomcap": "Bjælkens indstillinger",
+        "ctr_card": ("Tællere", "En enkel tæller med Gabas pote og op til otte tællere med navne – de holder styr på cyklusser og minder dig en række før om, hvad du skal gøre."),
+        "more": "Mere",
+        "less": "Mindre",
         "ctr_title": "Tæl alt, ikke kun diagrammet",
         "ctr_lead": "Et projekt er mere end ét diagram. Tællerne står på siden, lige ved opskriften – med dem tæller du rækker glatstrik fra opskriften, gentagelser og indtagninger.",
         "ctr_points": [
@@ -701,6 +796,8 @@ T = {
             "counters": "Gabi Knits på mobilen: widgetten Tællere over diagrammet Gabi – tre tællere med streger som i et kladdehæfte, påmindelsen »Næste række · Halsudskæring: −2 masker« og poten på 17",
             "counters-zoom": "Widgetten Tællere tæt på: Halsudskæring på 23 med indtagning hver 6. række, Ærme på 37, Ryg på 52 og påmindelsen for næste række",
             "menu": "Gabi Knits på mobil: menuen »…« åben over diagrammet Gabi, med alle funktioner samlet – projekter, diagram, tegning, tilbage til række 1, drej, liggende, zoom, tællere, historik, hjælp og indstillinger",
+            "rowbar": "Gabi Knits på mobil: række 27 i diagrammet Gabi under en lilla bjælke med violet kant, forstørret, med diagrammet skubbet fra hinanden over og under",
+            "rowbar-zoom": "Kortet Rækkebjælke i Indstillinger: forhåndsvisning af den lilla bjælke og seks færdige sæt",
         },
         "price_title": "Pris",
         "plans": [
@@ -789,8 +886,22 @@ T = {
             ("Tryck på diagrammet", "Gabi Knits hittar diagrammets ram och rutnät, räknar varven och ber dig sedan kontrollera. Kanterna justerar du med handtagen."),
             ("Sticka varv för varv", "Det aktuella varvet är tydligt markerat, och räknaren visar ”Varv 14 av 40”. ”Nästa varv” går vidare, ”Föregående varv” går tillbaka."),
         ],
-        "ctr_nav": "Räknare",
-        "ctr_eyebrow": "Nytt: räknare",
+        # Nowość 1.72 (2026-12-02): pasek rządka po swojemu - sekcja na wzór dawnej „Nowość: liczniki”, zaraz po
+        # „Jak to działa”. Liczniki przeszły do „Co potrafi” jako szeroka karta z „Więcej” (ctr_card + ctr_*).
+        "rb_nav": "Varvlist",
+        "rb_eyebrow": "Nytt",
+        "rb_title": "Varvlisten som du vill ha den",
+        "rb_lead": "Varje diagram är olika, och det är ögonen också. Ställ in listen så att varvet du stickar syns på en gång – färg, kant, förstoring – och förhandsvisningen visar varje ändring direkt.",
+        "rb_points": [
+            ("Färg och genomskinlighet", "Nio fyllnadsfärger, eller ingen fyllning alls – bara kanten. Genomskinligheten går från full färg till knappt synlig – diagrammets symboler syns alltid igenom."),
+            ("Kant och färdiga set", "Kantens färg och tjocklek, med sidokanter eller bara ett streck över och under varvet. Eller ett färdigt set med ett tryck: Diskret, Kraftig, Sval, Varm, Bara kant."),
+            ("Större varv, grannarna syns", "Förstora varvet du är på: liten, mellan eller stor. Diagrammet glider isär ovanför och under det, så att grannvarven syns hela. Resten av diagrammet kan du dämpa lätt eller starkt."),
+            ("Varje projekt på sitt sätt", "Varje projekt minns sin egen varvlist, och ”Ange som standard” ger den till nya projekt. Två tryck på listen öppnar dess inställningar. På e-ink väljer du ramens tjocklek och stil, sidorna och förstoringen."),
+        ],
+        "rb_zoomcap": "Listens inställningar",
+        "ctr_card": ("Räknare", "En enkel räknare med Gabas tass och upp till åtta räknare med namn – de håller koll på cykler och påminner dig ett varv i förväg om vad du ska göra."),
+        "more": "Mer",
+        "less": "Mindre",
         "ctr_title": "Räkna allt, inte bara diagrammet",
         "ctr_lead": "Ett projekt är mer än ett diagram. Räknarna finns direkt på sidan, bredvid mönstret – med dem räknar du varv slätstickning från mönstret, upprepningar och minskningar.",
         "ctr_points": [
@@ -825,6 +936,8 @@ T = {
             "counters": "Gabi Knits i mobilen: widgeten Räknare över diagrammet Gabi – tre räknare med streck som i ett anteckningshäfte, påminnelsen ”Nästa varv · Halsringning: −2 maskor” och tassen på 17",
             "counters-zoom": "Widgeten Räknare på nära håll: Halsringning på 23 med minskning vart 6:e varv, Ärm på 37, Bakstycke på 52 och påminnelsen för nästa varv",
             "menu": "Gabi Knits i mobilen: menyn ”…” öppen över diagrammet Gabi, med alla funktioner på ett ställe – projekt, diagram, rita, tillbaka till varv 1, vrid, liggande, zoom, räknare, historik, hjälp och inställningar",
+            "rowbar": "Gabi Knits i mobilen: varv 27 i diagrammet Gabi under en lila varvlist med violett kant, förstorad, med diagrammet isärskjutet ovanför och under",
+            "rowbar-zoom": "Kortet Varvlist i Inställningar: förhandsvisning av den lila listen och sex färdiga set",
         },
         "price_title": "Pris",
         "plans": [
